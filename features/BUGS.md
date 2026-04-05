@@ -26,6 +26,7 @@
 | BUG-10 | Low | PROJ-3 | `GET /api/ideas/[id]` nutzt `SELECT *` — könnte zukünftige sensible Spalten exponieren | Nächstes Sprint |
 | BUG-11 | Low | PROJ-5 | Comments API gibt `user_id` (Supabase Auth UUID) in öffentlicher Response zurück — minor information disclosure | — |
 | BUG-4b | Low | PROJ-4 | Kein Debounce auf Vote-Toggle — rapid clicks senden mehrere Requests (DB-Constraint verhindert Datenfehler) | — |
+| BUG-16 | Low | PROJ-3 | `GET /api/ideas` exponiert `user_id` (Supabase Auth UUID) pro Idee in öffentlicher Response — minor Information Disclosure (analog BUG-11) | — |
 
 ---
 
@@ -39,3 +40,5 @@
 | BUG-4 | PROJ-2 | Umlaut-Inkonsistenzen in user-facing Texten | 2026-04-05 (globaler Umlaut-Fix) |
 | BUG-12 | PROJ-7 | Kein Home-Link im Header | fix(PROJ-7) 2026-04-05 |
 | BUG-13 | PROJ-7 | Generischer Seiten-Titel statt app-spezifischem | fix(PROJ-7) 2026-04-05 |
+| BUG-14 | PROJ-3 | Meta description "Ueberblick" → "Überblick" | fix(PROJ-3) 2026-04-05 |
+| BUG-15 | PROJ-3 | Pagination aria-label "Naechste Seite" → "Nächste Seite" | fix(PROJ-3) 2026-04-05 |

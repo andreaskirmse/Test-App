@@ -100,7 +100,7 @@ export function IdeaListPagination({
             }}
             aria-disabled={currentPage >= totalPages}
             className={currentPage >= totalPages ? "pointer-events-none opacity-50" : "cursor-pointer"}
-            aria-label="Naechste Seite"
+            aria-label="Nächste Seite"
           />
         </PaginationItem>
       </PaginationContent>

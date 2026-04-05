@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import { ThumbsUp, Loader2 } from "lucide-react"
 import { toast } from "sonner"
+import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import {
   Tooltip,
@@ -93,19 +94,20 @@ export function VoteButton({
     )
   }
 
-  // Logged-out: read-only with tooltip
+  // Logged-out: clickable link to login
   if (!isLoggedIn) {
     return (
       <TooltipProvider>
         <Tooltip>
           <TooltipTrigger asChild>
-            <div
-              className="inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-sm text-muted-foreground cursor-default"
-              aria-label={`${voteCount} ${voteCount === 1 ? "Vote" : "Votes"}`}
+            <Link
+              href="/login?redirect=/board"
+              className="inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-sm text-muted-foreground hover:text-foreground hover:border-foreground transition-colors"
+              aria-label={`${voteCount} ${voteCount === 1 ? "Vote" : "Votes"} – Anmelden zum Voten`}
             >
               <ThumbsUp className="h-3.5 w-3.5" />
               <span>{voteCount}</span>
-            </div>
+            </Link>
           </TooltipTrigger>
           <TooltipContent>
             <p>Anmelden zum Voten</p>

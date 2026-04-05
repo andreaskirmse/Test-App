@@ -4,7 +4,7 @@ import { IdeaListSkeleton } from "@/components/ideas/idea-list-skeleton"
 
 export const metadata = {
   title: "Ideenboard",
-  description: "Alle eingereichten Ideen im Ueberblick",
+  description: "Alle eingereichten Ideen im Überblick",
 }
 
 export default function BoardPage() {

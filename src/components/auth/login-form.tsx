@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import { useSearchParams } from "next/navigation"
 import { useForm } from "react-hook-form"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { Loader2 } from "lucide-react"
@@ -22,6 +23,8 @@ import {
 export function LoginForm() {
   const [error, setError] = useState<string | null>(null)
   const [isLoading, setIsLoading] = useState(false)
+  const searchParams = useSearchParams()
+  const redirectTo = searchParams.get("redirect") || "/board"
 
   const form = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),
@@ -48,7 +51,7 @@ export function LoginForm() {
       }
 
       if (data.session) {
-        window.location.href = "/board"
+        window.location.href = redirectTo
       }
     } catch {
       setError("Ein unerwarteter Fehler ist aufgetreten. Bitte versuche es erneut.")

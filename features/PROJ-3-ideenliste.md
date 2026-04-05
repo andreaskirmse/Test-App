@@ -177,7 +177,7 @@ Keine neuen Pakete notwendig — alles bereits im Projekt vorhanden.
 
 ## QA Test Results
 
-Acceptance Criteria 6/7 passed (AC-6 deferred — no detail view yet), Edge Cases 3/4 passed, Build: PASS
+Acceptance Criteria 6/7 passed (AC-5 Search deferred by design), Edge Cases 4/4 passed, Build: PASS
 
 Offene Bugs → siehe `features/BUGS.md`
 

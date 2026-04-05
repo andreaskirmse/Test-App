@@ -47,11 +47,13 @@ export function IdeaList() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const [currentUserId, setCurrentUserId] = useState<string | undefined>(undefined)
+  const [isLoggedIn, setIsLoggedIn] = useState<boolean | null>(null)
 
   useEffect(() => {
     const supabase = createClient()
     supabase.auth.getUser().then(({ data: { user } }) => {
       setCurrentUserId(user?.id)
+      setIsLoggedIn(!!user)
     })
   }, [])
 
@@ -131,11 +133,22 @@ export function IdeaList() {
         </>
       )}
 
-      <div className="flex justify-center pt-2">
-        <Button asChild variant="outline">
-          <Link href="/submit">Neue Idee einreichen</Link>
-        </Button>
-      </div>
+      {isLoggedIn === false ? (
+        <div className="rounded-lg border bg-muted/40 px-6 py-5 text-center space-y-3">
+          <p className="text-sm text-muted-foreground">
+            Melde dich an, um Ideen einzureichen oder zu voten.
+          </p>
+          <Button asChild>
+            <Link href="/login?redirect=/board">Anmelden</Link>
+          </Button>
+        </div>
+      ) : (
+        <div className="flex justify-center pt-2">
+          <Button asChild variant="outline">
+            <Link href="/submit">Neue Idee einreichen</Link>
+          </Button>
+        </div>
+      )}
     </div>
   )
 }
