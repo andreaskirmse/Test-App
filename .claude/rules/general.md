@@ -72,10 +72,11 @@ After `/qa` completes, only write this to the feature spec — nothing more:
 
 **Allowed:**
 - One-line overall result: `Acceptance Criteria X/Y passed, Build: PASS`
-- One-line reference: `Offene Bugs → siehe features/BUGS.md`
+- One-line reference: `Offene Bugs → siehe features/BUGS.md` — exactly this, no additions
 
 **Not allowed — never write these to the feature spec:**
 - Bug lists of any kind — open bugs go to `features/BUGS.md`, not here
+- Bug IDs, bug counts, or resolved/fixed bug notes appended to the reference line
 - Detailed test case logs (AC-1: [x] ... Status: PASS)
 - Step-by-step reproduction instructions
 - Fixed/resolved bugs — the fix is in the code, the commit has the context
