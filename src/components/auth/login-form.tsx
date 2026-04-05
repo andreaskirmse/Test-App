@@ -24,7 +24,8 @@ export function LoginForm() {
   const [error, setError] = useState<string | null>(null)
   const [isLoading, setIsLoading] = useState(false)
   const searchParams = useSearchParams()
-  const redirectTo = searchParams.get("redirect") || "/board"
+  const rawRedirect = searchParams.get("redirect") ?? ""
+  const redirectTo = rawRedirect.startsWith("/") && !rawRedirect.startsWith("//") ? rawRedirect : "/board"
 
   const form = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),

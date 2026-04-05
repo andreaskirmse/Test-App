@@ -161,7 +161,7 @@ Card, Input, Button, Form, Label (all pre-installed)
 
 ## QA Test Results
 
-Acceptance Criteria 10/10 passed, Edge Cases 4/5 passed, Build: PASS
+Acceptance Criteria 10/10 passed, Edge Cases 5/5 passed, Build: PASS (Re-QA 2026-04-05)
 
 Offene Bugs → siehe `features/BUGS.md`
 

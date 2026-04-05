@@ -42,3 +42,5 @@
 | BUG-13 | PROJ-7 | Generischer Seiten-Titel statt app-spezifischem | fix(PROJ-7) 2026-04-05 |
 | BUG-14 | PROJ-3 | Meta description "Ueberblick" → "Überblick" | fix(PROJ-3) 2026-04-05 |
 | BUG-15 | PROJ-3 | Pagination aria-label "Naechste Seite" → "Nächste Seite" | fix(PROJ-3) 2026-04-05 |
+| BUG-17 | PROJ-1 | Open Redirect in LoginForm: `redirect`-Parameter ohne Validierung — fix: nur `/`-Pfade erlaubt, `//` blockiert | fix(PROJ-1) 2026-04-05 |
+| BUG-18 | PROJ-1 | `GITHUB_ACCESS_TOKEN` in `.env.local.example` ungenutzt | fix(PROJ-1) 2026-04-05 |
