@@ -50,8 +50,8 @@ export async function DELETE(request: NextRequest, context: RouteContext) {
     )
   }
 
-  // Write audit log entry
-  const { error: auditError } = await supabase.from("admin_audit_log").insert({
+  // Write audit log entry (with one retry)
+  const auditPayload = {
     admin_id: auth.user.id,
     action: "comment_deleted",
     target_type: "comment",
@@ -61,10 +61,18 @@ export async function DELETE(request: NextRequest, context: RouteContext) {
       author_id: comment.user_id,
       text_preview: comment.text.slice(0, 100),
     },
-  })
-
+  }
+  let { error: auditError } = await supabase.from("admin_audit_log").insert(auditPayload)
   if (auditError) {
-    console.error("Audit log insert failed:", auditError)
+    console.error("Audit log insert failed (attempt 1):", auditError)
+    ;({ error: auditError } = await supabase.from("admin_audit_log").insert(auditPayload))
+  }
+  if (auditError) {
+    console.error("Audit log insert failed (attempt 2):", auditError)
+    return NextResponse.json(
+      { error: "Aktion erfolgreich, aber Audit-Log konnte nicht geschrieben werden" },
+      { status: 500 }
+    )
   }
 
   return NextResponse.json({ success: true })

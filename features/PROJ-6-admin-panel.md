@@ -88,8 +88,7 @@ Hard delete (no soft delete). Text preview stored in audit log for traceability.
 
 ## QA Test Results
 Acceptance Criteria 7/7 passed, Build: PASS, Lint: PASS
-
-All bugs fixed. Build: PASS
+Offene Bugs → siehe features/BUGS.md
 
 ## Deployment
 - **Production URL:** https://test-1laxp0ur5-andreas-kirmses-projects.vercel.app/admin

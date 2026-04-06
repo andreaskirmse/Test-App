@@ -79,17 +79,25 @@ export async function PATCH(request: NextRequest, context: RouteContext) {
     )
   }
 
-  // Write audit log entry
-  const { error: auditError } = await supabase.from("admin_audit_log").insert({
+  // Write audit log entry (with one retry)
+  const auditPayload = {
     admin_id: auth.user.id,
     action: "status_changed",
     target_type: "idea",
     target_id: id,
     details: { old_status: oldStatus, new_status: newStatus },
-  })
-
+  }
+  let { error: auditError } = await supabase.from("admin_audit_log").insert(auditPayload)
   if (auditError) {
-    console.error("Audit log insert failed:", auditError)
+    console.error("Audit log insert failed (attempt 1):", auditError)
+    ;({ error: auditError } = await supabase.from("admin_audit_log").insert(auditPayload))
+  }
+  if (auditError) {
+    console.error("Audit log insert failed (attempt 2):", auditError)
+    return NextResponse.json(
+      { error: "Aktion erfolgreich, aber Audit-Log konnte nicht geschrieben werden" },
+      { status: 500 }
+    )
   }
 
   return NextResponse.json({ idea: updatedIdea })

@@ -130,7 +130,7 @@ No new packages — all already installed:
 
 ## QA Test Results
 
-**Re-tested:** 2026-04-02 | Acceptance Criteria 7/8 passed, Build: PASS
+**Re-tested:** 2026-04-06 | Acceptance Criteria 7.5/8 passed, Build: PASS
 
 Offene Bugs → siehe `features/BUGS.md`
 

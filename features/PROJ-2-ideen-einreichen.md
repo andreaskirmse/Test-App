@@ -134,7 +134,7 @@ Keine neuen Pakete notwendig — alles bereits im Projekt vorhanden.
 
 ## QA Test Results
 
-Acceptance Criteria 6/7 passed (AC-4 deferred — no detail page yet), Edit/Delete 10/10 passed, Build: PASS
+Acceptance Criteria 7/7 passed, Build: PASS
 
 Offene Bugs → siehe `features/BUGS.md`
 

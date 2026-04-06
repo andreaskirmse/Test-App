@@ -121,13 +121,9 @@ No new packages required — all existing shadcn/ui components cover the UI need
 - **POST /api/ideas/[id]/comments:** Auth required (401 if not logged in). Zod validation on body. Rate limit: 10 comments/user/hour (429 on exceed). Returns created comment with `author_name`.
 - **Design decision:** Used two-query approach (comments + profiles) instead of embedded join, since `comments.user_id` FK points to `auth.users`, not `profiles`. Consistent with existing RPC pattern.
 
-## QA Test Results
+## QA Test Results (Re-QA 2026-04-06)
 
-Acceptance Criteria 6/7 passed, Build: PASS
-
-Acceptance Criteria 6/7 passed, Build: PASS
-
-Security Audit: keine Critical/High Findings. Production-ready: YES
+Acceptance Criteria 7/7 passed, Build: PASS
 
 Offene Bugs → siehe `features/BUGS.md`
 

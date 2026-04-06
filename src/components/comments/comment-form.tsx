@@ -49,7 +49,7 @@ export function CommentForm({ ideaId, onCommentCreated }: CommentFormProps) {
 
       if (!res.ok) {
         if (res.status === 429) {
-          setError(body.error || "Rate-Limit erreicht. Bitte spaeter erneut versuchen.")
+          setError(body.error || "Rate-Limit erreicht. Bitte später erneut versuchen.")
           return
         }
         if (res.status === 400 && body.details?.text) {
