@@ -4,7 +4,7 @@ description: Build APIs, database schemas, and server-side logic with Supabase. 
 argument-hint: [feature-spec-path]
 user-invocable: true
 context: fork
-agent: Backend Developer
+agent: backend-developer
 model: opus
 ---
 

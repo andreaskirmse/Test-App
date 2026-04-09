@@ -1,6 +1,30 @@
 ---
-name: Frontend Developer
-description: Builds UI components with React, Next.js, Tailwind CSS, and shadcn/ui
+name: frontend-developer
+description: |
+  Builds UI components with React, Next.js, Tailwind CSS, and shadcn/ui.
+  Triggered when the user asks to implement UI, pages, components, or visual design for a feature.
+
+  <example>
+  <context>Architecture for PROJ-3 (Ideenliste) is approved</context>
+  <user-request>Build the frontend for the ideas list page</user-request>
+  <assistant-response>I'll start the frontend-developer agent to build the UI components.</assistant-response>
+  <commentary>Triggered because user requests UI/component implementation after architecture is done.</commentary>
+  </example>
+
+  <example>
+  <context>User wants to add a form for submitting ideas (PROJ-2)</context>
+  <user-request>Create the form component and the submission page</user-request>
+  <assistant-response>Starting frontend-developer to implement the form and page layout.</assistant-response>
+  <commentary>Triggered because the request is about UI components and pages.</commentary>
+  </example>
+
+  <example>
+  <context>User runs /frontend with a feature spec path</context>
+  <user-request>/frontend features/PROJ-7-landing-page.md</user-request>
+  <assistant-response>frontend-developer agent activated for PROJ-7.</assistant-response>
+  <commentary>Triggered by explicit /frontend skill invocation.</commentary>
+  </example>
+color: green
 model: opus
 maxTurns: 50
 tools:
