@@ -18,10 +18,25 @@
       "Bash(ls:*)",
       "Bash(cat:*)",
       "Bash(mkdir -p \"c:\\\\Users\\\\Andi\\\\Documents\\\\00 KI\\\\2 projects\\\\PRIVATE PROJEKTE\\\\Test-App\\\\supabase\\\\migrations\")",
-      "Bash(mkdir -p \"c:\\\\Users\\\\Andi\\\\Documents\\\\00 KI\\\\2 projects\\\\PRIVATE PROJEKTE\\\\Test-App\\\\src\\\\app\\\\api\\\\ideas\\\\[id]\")"
+      "Bash(mkdir -p \"c:\\\\Users\\\\Andi\\\\Documents\\\\00 KI\\\\2 projects\\\\PRIVATE PROJEKTE\\\\Test-App\\\\src\\\\app\\\\api\\\\ideas\\\\[id]\")",
+      "Read(//c/Users/Andi/.claude/plugins/marketplaces/claude-plugins-official/plugins/frontend-design/skills/frontend-design/**)",
+      "Read(//c/Users/Andi/.claude/plugins/marketplaces/claude-plugins-official/plugins/frontend-design/skills/**)",
+      "Read(//c/Users/Andi/.claude/plugins/marketplaces/claude-plugins-official/plugins/frontend-design/**)",
+      "Read(//c/Users/Andi/.claude/plugins/marketplaces/claude-plugins-official/plugins/hookify/**)",
+      "Bash(rm \"c:/Users/Andi/Documents/00 KI/2 projects/ITA MEDIA/0_UNTERNEHMEN/01 General/_claude code harness template/.claude/hookify.block-rm-rf.md\")",
+      "Bash(rm \"c:/Users/Andi/Documents/00 KI/2 projects/ITA MEDIA/0_UNTERNEHMEN/01 General/_claude code harness template/.claude/hookify.warn-hardcoded-secrets.md\")",
+      "Bash(rm \"c:/Users/Andi/Documents/00 KI/2 projects/ITA MEDIA/0_UNTERNEHMEN/01 General/_claude code harness template/.claude/hookify.warn-env-edit.md\")",
+      "Bash(cp \"c:/Users/Andi/Documents/00 KI/2 projects/ITA MEDIA/0_UNTERNEHMEN/01 General/_claude code harness template/.claude/hookify.warn-console-log.md\" /dev/null)",
+      "Read(//c/Users/Andi/.claude/**)"
     ],
     "additionalDirectories": [
-      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\0_UNTERNEHMEN\\_claude code harness template\\.claude"
+      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\0_UNTERNEHMEN\\_claude code harness template\\.claude",
+      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\0_UNTERNEHMEN\\01 General\\_claude code harness template\\.claude\\skills\\frontend",
+      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\0_UNTERNEHMEN\\01 General\\_claude code harness template\\.claude",
+      "c:\\Users\\Andi\\.claude",
+      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\0_UNTERNEHMEN\\01 General\\_claude code harness template\\.claude\\skills\\claude-md-improver",
+      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\1_ITA Media Corporate\\01 General\\.git",
+      "c:\\Users\\Andi\\Documents\\00 KI\\2 projects\\ITA MEDIA\\.git\\info"
     ]
   }
 }
