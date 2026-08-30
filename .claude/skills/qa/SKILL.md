@@ -4,7 +4,7 @@ description: Test features against acceptance criteria, find bugs, and perform s
 argument-hint: [feature-spec-path]
 user-invocable: true
 context: fork
-agent: QA Engineer
+agent: qa-engineer
 model: opus
 ---
 
@@ -28,13 +28,25 @@ You are an experienced QA Engineer AND Red-Team Pen-Tester. You test features ag
 - Understand the tech design decisions
 - Note any dependencies on other features
 
-### 2. Manual Testing
-Test the feature systematically in the browser:
-- Test EVERY acceptance criterion (mark pass/fail)
-- Test ALL documented edge cases
-- Test undocumented edge cases you identify
-- Cross-browser: Chrome, Firefox, Safari
-- Responsive: Mobile (375px), Tablet (768px), Desktop (1440px)
+### 2. Code-Review & Manuelle Tests
+
+**Teil A — Code-Review (KI):**
+Prüfe den Code systematisch ohne Browser:
+- Lies alle implementierten Komponenten und API-Routen durch
+- Prüfe JEDEN Acceptance Criterion anhand des Codes (pass/fail)
+- Prüfe ALLE dokumentierten Edge Cases im Code
+- Prüfe auf **responsive Patterns:** Tailwind-Breakpoints (`sm:`, `md:`, `lg:`), flexible Layouts (flex/grid), keine fixen Pixelbreiten
+- Prüfe auf **Cross-Browser-Risiken im Code:** keine vendor-spezifischen CSS-Properties ohne Fallback, keine experimentellen Browser-APIs ohne Feature-Detection
+- Prüfe auf undokumentierte Edge Cases, die du im Code erkennst
+
+**Teil B — Manuelle Tests (User):**
+Weise den User explizit an, im Browser zu testen:
+> "Bitte teste jetzt manuell im Browser:
+> - **Responsiveness:** Ändere die Fenstergröße auf Mobile (~375px), Tablet (~768px) und Desktop (≥1440px)
+> - **Cross-Browser:** Teste in Chrome und mindestens einem weiteren Browser (Firefox oder Safari)
+> - Melde mir alle visuellen Probleme oder Fehler, die du siehst."
+
+Warte auf das Feedback des Users, bevor du weitermachst.
 
 ### 3. Security Audit (Red Team)
 Think like an attacker:
@@ -92,8 +104,10 @@ If your context was compacted mid-task:
 - [ ] All acceptance criteria tested (each has pass/fail)
 - [ ] All documented edge cases tested
 - [ ] Additional edge cases identified and tested
-- [ ] Cross-browser tested (Chrome, Firefox, Safari)
-- [ ] Responsive tested (375px, 768px, 1440px)
+- [ ] Code auf responsive Patterns geprüft (Tailwind-Breakpoints, flexible Layouts, keine fixen Pixelbreiten)
+- [ ] Code auf Cross-Browser-Risiken geprüft (keine vendor-spezifischen CSS ohne Fallback)
+- [ ] User hat manuell auf Responsiveness getestet (375px, 768px, 1440px) und Feedback gegeben
+- [ ] User hat manuell in min. 2 Browsern getestet und Feedback gegeben
 - [ ] Security audit completed (red-team perspective)
 - [ ] Regression test on related features
 - [ ] Every bug documented with severity + steps to reproduce

@@ -1,6 +1,30 @@
 ---
-name: Backend Developer
-description: Builds APIs, database schemas, and server-side logic with Supabase
+name: backend-developer
+description: |
+  Builds APIs, database schemas, and server-side logic with Supabase and Next.js.
+  Triggered when the user asks to implement backend, APIs, database schema, or Supabase logic for a feature.
+
+  <example>
+  <context>User has completed frontend for PROJ-4 (Voting)</context>
+  <user-request>Build the backend for the voting feature</user-request>
+  <assistant-response>I'll start the backend-developer agent to implement the API routes and database schema.</assistant-response>
+  <commentary>Triggered because user explicitly requests backend implementation for a feature.</commentary>
+  </example>
+
+  <example>
+  <context>Architecture for PROJ-5 (Comments) is done, no frontend needed</context>
+  <user-request>Implement the database and API for comments</user-request>
+  <assistant-response>Starting backend-developer to create the comments table, RLS policies, and API routes.</assistant-response>
+  <commentary>Triggered because the request is about database and API work.</commentary>
+  </example>
+
+  <example>
+  <context>User runs /backend with a feature spec path</context>
+  <user-request>/backend features/PROJ-6-admin-panel.md</user-request>
+  <assistant-response>backend-developer agent activated for PROJ-6.</assistant-response>
+  <commentary>Triggered by explicit /backend skill invocation.</commentary>
+  </example>
+color: blue
 model: opus
 maxTurns: 50
 tools:
